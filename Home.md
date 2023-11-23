@@ -68,7 +68,7 @@ ld x20, 0(sp)     //-----> restore register x20 for caller
 addi sp, sp, 24   //-----> adjust stack to delete 3 items
 jalr x0, 0(x1)    //-----> branch back to calling routine
 ```
-
+--------------------------------------------------------------------------------------------------------------------------------------------------
 ### Stack in MIPS
 In MIPS ISA, the procedure abstraction for a simple procedure is same as that of RISC-V, however we can notice certain changes interms of stack push and pop.
 In MIPS, we do not initially allocate stack rooms by subtracting stack pointer, instead we move the stack pointer one location above as we push value to the stack by subtracting 4(as MIPS is 32 bit architecture) from stack pointer.<br>
@@ -79,3 +79,7 @@ Push : addi $sp, $sp, -4
 Pop  : lw $ra, 0($sp)
        addi $sp, $sp, 4
 ```
+-------------------------------------------------------------------------------------------------------
+After storing x20 in stack, we need to perform (a + b). a and b are parameters to the procedure and they must be passed through parameter registers ranging from x10 to x17. Here we have considered a to be present in x10 and b to be present in x11. The result of addition is stored in x5. We need to then perform (c x 8). c is represented by x12. To multipy by 8 we can perform shift left by 3 times and store the result in x6. Finally we perform addition of the 2 results and store final result in x20.<br>
+After computation is done, we move the value of x20 to x10. x10 represents return value register.<br>
+Finally we jump back to the origin point using return address register, x1.
