@@ -14,7 +14,7 @@ return f;
 ```
 Above code represents a function definition in C with return type long long int which is a signed datatype of 64 bit(8 bytes) wide. It performs arithmetic operation on 4 variables which are all of long long int too.
  
-### Compiled RISC-V assembly code
+### Compiled RISC-V assembly code:
 ```assembly
 simple_procedure:
 addi sp, sp, -24  //-----> provide 3 stack rooms 
