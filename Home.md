@@ -82,4 +82,5 @@ Pop  : lw $ra, 0($sp)
 -------------------------------------------------------------------------------------------------------
 After storing x20 in stack, we need to perform (a + b). a and b are parameters to the procedure and they must be passed through parameter registers ranging from x10 to x17. Here we have considered a to be present in x10 and b to be present in x11. The result of addition is stored in x5. We need to then perform (c x 8). c is represented by x12. To multipy by 8 we can perform shift left by 3 times and store the result in x6. Finally we perform addition of the 2 results and store final result in x20.<br>
 After computation is done, we move the value of x20 to x10. x10 represents return value register.<br>
+We then restore the value of x20 register using load/pop from stack instruction.<br>
 Finally we jump back to the origin point using return address register, x1.
