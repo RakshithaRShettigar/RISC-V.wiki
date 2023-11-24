@@ -14,7 +14,7 @@ The execution of a procedure, the program must follow these six steps:
 4. Perform the desired task: Executing a specific task by using a pre-set set of instructions simplifies the overall design.
 5. Return appropriate result: We need to know where you came from so that return can be appropriately made because call may occur from several different points and return has to be made accordingly.
 
-# Registers in procedure abstraction
+### Registers in procedure abstraction
 
 ###
  Registers are the fastest place to hold data in a computer because they are physically located on the CPU chip, reducing access time. Their design prioritizes speed and low latency, making them ideal for temporarily holding small amounts of data that the CPU is actively processing,so we want to use them as much as possible . RISC-V software follows the following convention for procedure calling in allocating its 32 registers:
@@ -54,6 +54,10 @@ The program that initiate a procedure and provides the necessary parameter value
 ### Callee
 
 A procedure that executes a series of stored instructions based on parameters provided by the caller and then returns control to the caller.
+
+### Registers in MIPS
+Register $a0-$a3: These are the registers that work as inputs to procedure during parameter passing in MIPS.
+Register $v0, $v1: These are the registers that work as outputs of procedure.
 
 ## PROGRAM COUNTER
 The stored-program idea is a fundamental concept in computer architecture. It suggests that both program instructions and data can be stored in the computer's memory. To do this, there must be a way to keep track of the memory address of the current instruction being executed. 
