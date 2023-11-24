@@ -127,7 +127,7 @@ For pushing values to stack we need to follow below steps:
 
 <p align="center"> <img src="https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/aa1c7cd8-1776-4460-9746-bb6802372d43" width="60%" height="60%">
 
-In tha above diagram we have considered an example where sp register has value preset to 64'h28 and thus it points to corresponding memory address 64'h28.
+In the above diagram we have considered an example where sp register has value preset to 64'h28 and thus it points to corresponding memory address 64'h28.
 
 <p align="center"> <img src="https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/0d04e3ab-99b8-401a-97d1-e4a10a0ffe1a" width = "60%" height = "60%">
 
@@ -156,7 +156,7 @@ jalr x0, 0(x1)    //-----> branch back to calling routine
 --------------------------------------------------------------------------------------------------------------------------------------------------
 ### Stack in MIPS
 In MIPS ISA, the procedure abstraction for a simple procedure is same as that of RISC-V, however we can notice certain changes interms of stack push and pop.
-In MIPS, we do not initially allocate stack rooms by subtracting stack pointer, instead we move the stack pointer one location above as we push value to the stack by subtracting 4(as MIPS is 32 bit architecture) from stack pointer.<br>
+In MIPS, we do not initially allocate stack rooms by subtracting stack pointer, instead we move the stack pointer one location above as we push value to the stack by subtracting 4(for storing word) from stack pointer.<br>
 The push and pop operations in MIPS is given as:<br>
 ```
 Push : addi $sp, $sp, -4
@@ -233,4 +233,5 @@ Return address is x1
 
 Pass argument as 3
 
-![WhatsApp Image 2023-11-24 at 09 45 02](https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/1157ae84-5064-435f-86a0-ed644c56f2f4)
+![WhatsApp Image 2023-11-24 at 10 05 22](https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/132fff6b-e991-4349-b69d-c748cec51b63)
+
