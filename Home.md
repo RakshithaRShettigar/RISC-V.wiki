@@ -56,7 +56,7 @@ The program that initiate a procedure and provides the necessary parameter value
 A procedure that executes a series of stored instructions based on parameters provided by the caller and then returns control to the caller.
 
 ### Registers in MIPS
-Register $a0-$a3: These are the registers that work as inputs to procedure during parameter passing in MIPS.
+Register $a0-$a3: These are the registers that work as inputs to procedure during parameter passing in MIPS.<br>
 Register $v0, $v1: These are the registers that work as outputs of procedure.
 
 ## PROGRAM COUNTER
