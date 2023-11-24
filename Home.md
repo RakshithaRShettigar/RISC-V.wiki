@@ -41,11 +41,12 @@ For pushing values to stack we need to follow below steps:
 1. We first need to subtract the value from sp register to create rooms in stack(stack expansion). In the above example we need to create 3 rooms for 3 doublewords, this value is computed as (16 x 3) i.e., (doubleword x 3) = 24
 2. We then store values at stack locations in the order of higher memory location to lower memory location. This is done by providing right offset values in store doubleword instruction.
 
-![stack drawio](https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/aa1c7cd8-1776-4460-9746-bb6802372d43)
+<p align="center"> <img src="https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/aa1c7cd8-1776-4460-9746-bb6802372d43" width="60%" height="60%">
 
 In tha above diagram we have considered an example where sp register has value preset to 64'h28 and thus it points to corresponding memory address 64'h28.
 
-![stack2 drawio](https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/f3be93e5-2285-4015-bd6d-07610b2da68c)
+<p align="center"> <img src="https://github.com/RakshithaRShettigar/RISC-V/assets/109401667/0d04e3ab-99b8-401a-97d1-e4a10a0ffe1a" width = "60%" height = "60%">
+
 
 In the above diagram we have allocate 3 doubleword room stack by subtarcting 24. Thus now sp points to 64'h10 and the values from x5, x6 and x20 are pushed to 64'h10, 64'h18 and 64'h20.
 
