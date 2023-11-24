@@ -21,8 +21,8 @@ The execution of a procedure, the program must follow these six steps:
 1. Register x10–x17: Eight parameter registers which is to pass parameters or return values.
 2. Register x1: one return address register to return to the point of origin.
 
-RISC-V assembly language includes an instruction just for the procedures:_*jump -and-link *_instruction .
-jump-and-link instruction  :A command that jumps to a specific location in the program while also remembering where to go next by saving that address in a register.
+RISC-V assembly language includes an instruction just for the procedures:_*jump -and-link *_instruction.<br>
+**jump-and-link instruction**  :A command that jumps to a specific location in the program while also remembering where to go next by saving that address in a register.
  
 Example:
 ```
@@ -55,10 +55,12 @@ The program that initiate a procedure and provides the necessary parameter value
 
 A procedure that executes a series of stored instructions based on parameters provided by the caller and then returns control to the caller.
 
+--------------------------------------------------------------
 ### Registers in MIPS
 1. Register $a0-$a3: These are the registers that work as inputs to procedure during parameter passing in MIPS.<br>
 2. Register $v0, $v1: These are the registers that work as outputs of procedure.
-
+3. Register $ra: It is the return address register.
+-------------------------------------------------------------
 ## PROGRAM COUNTER
 The stored-program idea is a fundamental concept in computer architecture. It suggests that both program instructions and data can be stored in the computer's memory. To do this, there must be a way to keep track of the memory address of the current instruction being executed. 
 
@@ -183,6 +185,7 @@ Procedures that call other procedures
 
 Let's take an example:
 
+```c
        long long int fact (long long int n)
 
        {
@@ -192,7 +195,7 @@ Let's take an example:
            else return n * fact(n - 1);
 
        }
-  
+```  
  
 – Argument n in x10
 
