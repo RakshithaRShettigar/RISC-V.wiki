@@ -56,8 +56,8 @@ The program that initiate a procedure and provides the necessary parameter value
 A procedure that executes a series of stored instructions based on parameters provided by the caller and then returns control to the caller.
 
 ### Registers in MIPS
-Register $a0-$a3: These are the registers that work as inputs to procedure during parameter passing in MIPS.<br>
-Register $v0, $v1: These are the registers that work as outputs of procedure.
+1. Register $a0-$a3: These are the registers that work as inputs to procedure during parameter passing in MIPS.<br>
+2. Register $v0, $v1: These are the registers that work as outputs of procedure.
 
 ## PROGRAM COUNTER
 The stored-program idea is a fundamental concept in computer architecture. It suggests that both program instructions and data can be stored in the computer's memory. To do this, there must be a way to keep track of the memory address of the current instruction being executed. 
